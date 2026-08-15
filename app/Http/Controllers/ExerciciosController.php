@@ -49,4 +49,33 @@ class ExerciciosController extends Controller
         $erro = "Não é possível dividir por zero!";
         return view('exer4', ['erro' => $erro]);
     }
+
+    public function abrirFormExer5(){
+        return view('exer5');
+    }
+    public function respostaExer5(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $valor3 = $request->valor3;
+        $nota = ($valor1 + $valor2 + $valor3)/3;
+        return view('exer5', ['nota' => $nota]);
+    }
+
+    public function abrirFormExer6(){
+        return view('exer6');
+    }
+    public function respostaExer6(Request $request){
+        $valor1 = $request->valor1;
+        $temp = ($valor1 * 9/5) + 32;
+        return view('exer6', ['temp' => $temp]);
+    }
+
+    public function abrirFormExer7(){
+        return view('exer7');
+    }
+    public function respostaExer7(Request $request){
+        $valor1 = $request->valor1;
+        $temp = ($valor1 - 32) * 5/9;
+        return view('exer7', ['temp' => $temp]);
+    }
 }
