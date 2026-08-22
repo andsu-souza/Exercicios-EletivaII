@@ -78,4 +78,103 @@ class ExerciciosController extends Controller
         $temp = ($valor1 - 32) * 5/9;
         return view('exer7', ['temp' => $temp]);
     }
+
+    public function abrirFormExer8(){
+        return view('exer8');
+    }
+    public function respostaExer8(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $mult = $valor1 * $valor2;
+        return view('exer8', ['mult' => $mult]);
+    }
+
+    public function abrirFormExer9(){
+        return view('exer9');
+    }
+    public function respostaExer9(Request $request){
+        $valor1 = $request->valor1;
+        $area = M_PI * ($valor1 ** 2);
+        return view('exer9', ['area' => $area]);
+    }
+
+    public function abrirFormExer10(){
+        return view('exer10');
+    }
+    public function respostaExer10(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $mult = $valor1 * 2 + 2 * $valor2;
+        return view('exer10', ['mult' => $mult]);
+    }
+
+    public function abrirFormExer11(){
+        return view('exer11');
+    }
+    public function respostaExer11(Request $request){
+        $valor1 = $request->valor1;
+        $peri = M_PI * $valor1 * 2;
+        return view('exer11', ['peri' => $peri]);
+    }
+
+    public function abrirFormExer12(){
+        return view('exer12');
+    }
+    public function respostaExer12(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $elev = $valor1 ** $valor2;
+        return view('exer12', ['elev' => $elev]);
+    }
+
+    public function abrirFormExer13(){
+        return view('exer13');
+    }
+    public function respostaExer13(Request $request){
+        $valor1 = $request->valor1;
+        $cent = $valor1 * 100;
+        return view('exer13', ['cent' => $cent]);
+    }
+
+    public function abrirFormExer14(){
+        return view('exer14');
+    }
+    public function respostaExer14(Request $request){
+        $valor1 = $request->valor1;
+        $milha = $valor1 * 0.621371;
+        return view('exer14', ['milha' => $milha]);
+    }
+
+    public function abrirFormExer15(){
+        return view('exer15');
+    }
+    public function respostaExer15(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $imc = $valor1 / $valor2 ** 2;
+        return view('exer15', ['imc' => $imc]);
+    }
+
+    public function abrirFormExer16(){
+        return view('exer16');
+    }
+    public function respostaExer16(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $desc = 1 - ($valor2 / 100);
+        $att = $valor1 * $desc;
+        return view('exer16', ['att' => $att]);
+    }
+
+    public function abrirFormExer17(){
+        return view('exer17');
+    }
+    public function respostaExer17(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $valor3 = $request->valor3;
+        $juros = $valor2 /100;
+        $total = $valor1 + ($valor1 * $juros * $valor3);
+        return view('exer17', ['total' => $total]);
+    }
 }
