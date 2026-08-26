@@ -177,4 +177,36 @@ class ExerciciosController extends Controller
         $total = $valor1 + ($valor1 * $juros * $valor3);
         return view('exer17', ['total' => $total]);
     }
+
+    public function abrirFormExer18(){
+        return view('exer18');
+    }
+    public function respostaExer18(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $valor3 = $request->valor3;
+        $juros = $valor2 /100;
+        $total = $valor1 * (1 + $juros) ** $valor3;
+        return view('exer18', ['total' => $total]);
+    }
+
+    public function abrirFormExer19(){
+        return view('exer19');
+    }
+    public function respostaExer19(Request $request){
+        $valor1 = $request->valor1;
+        $horas = $valor1 * 24;
+        $minu = $valor1 * 1440;
+        $seg = $valor1 * 86400;
+        return view('exer19', ['horas' => $horas, 'minu' => $minu, 'seg' => $seg]);
+    }
+
+    public function abrirFormExer20(){
+        return view('exer20');
+    }
+    public function respostaExer20(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $velo = $valor1 / $valor2;
+        return view('exer20', ['velo' => $velo]);
 }
